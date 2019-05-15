@@ -14,9 +14,19 @@ Add a module into the selected Azure IoT Edge Solution.
 * Otherwise, just the module referenced will be added into **deployment.template.json** and **deployment.debug.template.json**
 
 ### Azure IoT Edge: Build IoT Edge Module Image
+Build the module docker image with specific platform (Dockerfile) user selected.
+* Platform list is populated from the **"platforms"** field defined in the module.json file.
+* The final image tag is generated with the fields defined in module.json with format \<repository\>:\<version\>-\<platform\>. For example "localhost:5000/samplemodule:0.0.1-amd64".
 
 ### Azure IoT Edge: Build and Push IoT Edge Module Image
+Build the module docker image with specific platform (Dockerfile) user selected. And push the result image to the docker registry.
+* Since docker push needs user login to the corresponding registry. Please make sure you have docker login the target registry before running this command.
+
 ### Azure IoT Edge: Build IoT Edge Solution
+Build the custom module images referenced in the deployment template file and generate the deployment manifest under ./config folder.
+* The default platform is used to pick the Dockerfile for the module is there is no explicit platform specified. (${MODULES.\<module\>})
+* If you would like to override the default platform. You can specify the platform like ${MODULES.\<module\>.\<platform\>}
+
 ### Azure IoT Edge: Build and Push IoT Edge Solution
 ### Azure IoT Edge: Generate IoT Edge Deployment Manifest
 ### Azure IoT Edge: Set Default Target Platform for Edge Solution
