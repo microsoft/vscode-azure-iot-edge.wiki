@@ -1,7 +1,9 @@
 # Prerequisites
 * Docker CE
 * Visual Studio Code configured with Azure IoT Tools
-* iotedgehubdev
+
+   iotedgehubdev
+
 * .NET Core 2.1 SDK
 * C# for Visual Studio Code extension
 
@@ -43,4 +45,9 @@ Currently, Visual Studio Code can develop C# modules for **Linux AMD64** and **L
 5. Add or update the module twin of CSharpModule in deployment.template.json and deployment.debug.template.json
 
 # Build and run the solution project with simulator
+1. Setup IoT Edge Simulator
+2. Build and run
+3. Check logs and status
+4. Attach to the running CSharpModule container
+
 # Single module debug
