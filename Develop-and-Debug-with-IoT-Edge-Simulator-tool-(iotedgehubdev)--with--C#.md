@@ -64,3 +64,12 @@ In the Visual Studio Code Explorer view, right-click the deployment.debug.templa
 1. Run the command **Azure IoT Edge: Start IoT Edge Hub Simulator for Single Module** from the Visual Studio Code command palette. When prompted, use the value **input1** from the default module code (or the equivalent value from your custom module code) as the input name for your module application. The command starts the edgeHubDev container and a testing utility module container. You can see the outputs below in the integrated terminal if the simulator has been started in single module mode successfully. You can also see a curl command to help send message through. You will use it later.
 
 *The **edgeHubDev** container is the core of the local IoT Edge simulator. It can run on your development machine without the IoT Edge security daemon and provides environment settings for your native module app or module containers. The input container exposes REST APIs to help bridge messages to the target input channel on your module.*
+
+2. Build the module project. In the Visual Studio Code integrated terminal, change the directory to the <your module name> folder, and then run `dotnet build` to build .NET Core application.
+
+3. Add breakpoint in the source code
+
+4. Navigate to the Visual Studio Code Debug view by selecting View > Debug. Select the debug configuration **\<your module name\> Local Debug (.NET Core)** from the dropdown.
+
+***Note**: If your .NET Core TargetFramework is not consistent with your program path in launch.json, you'll need to manually update the program path in launch.json to match the TargetFramework in your .csproj file so that Visual Studio Code can successfully launch this program.*
+
