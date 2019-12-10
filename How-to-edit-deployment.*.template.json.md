@@ -18,7 +18,7 @@
 
      **${MODULEDIR.<../../outmodule>.debug}**
 
-     **${MODULEDIR.<../../outmodule>.[platform key]}** for example ${MODUELDIR.<../../outmodule>.amd64.debug}
+     **${MODULEDIR.<../../outmodule>.[platform key]}** for example ${MODULEDIR.<../../outmodule>.amd64.debug}
   
   When building the module images in the deployment, it will first get the "module.json" file under the module folder, and with the global  
  
