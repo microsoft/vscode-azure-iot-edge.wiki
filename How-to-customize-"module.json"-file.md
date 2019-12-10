@@ -1,4 +1,3 @@
-# What is "module.json"
 "module.json" is a file which helps to manage the version and platform for edge module. This file is used as the source information when building an edge module. In this file, it describes
 * **image.repository** : The repository of the module
 * **image.tag.version** : The version of the module
