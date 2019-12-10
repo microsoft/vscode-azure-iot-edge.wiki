@@ -1,1 +1,1 @@
-schema
+"deployment.\*.template.json" is compatible with the [edge deployment manifest](https://docs.microsoft.com/en-us/azure/iot-edge/module-composition) JSON document. It helps to improve the module "createOptions" editing experience. And also provide the capability to parse environment variables, module reference schema. Following list the differences between "deployment.\*.template.json" and edge deployment manifest.
