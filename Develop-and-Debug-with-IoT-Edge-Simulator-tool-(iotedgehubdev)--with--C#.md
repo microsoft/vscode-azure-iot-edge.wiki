@@ -41,8 +41,8 @@ Currently, Visual Studio Code can develop C# modules for **Linux AMD64** and **L
 1. Open **modules > CSharpModule > Program.cs**. This file contains the sample methods to communicate with edgeHub.
 2. Edit the source code or add more source files. 
 3. Update **modules > CSharpModule > Dockerfile.amd64** and **modules > CSharpModule > Dockerfile.amd64.debug** if necessary.
-4. If docker build arguments needs to be updated please update **modules > CSharpModule >  module.json**. Please refer to the doc for the description of module.json file.
-5. Add or update the module twin of CSharpModule in deployment.template.json and deployment.debug.template.json
+4. If docker build arguments needs to be updated please update **modules > CSharpModule >  module.json**. Please refer to the doc for the description of [module.json](https://github.com/microsoft/vscode-azure-iot-edge/wiki/How-to-customize-%22module.json%22-file) file.
+5. Add or update the module twin of CSharpModule in [deployment.template.json and deployment.debug.template.json](https://github.com/microsoft/vscode-azure-iot-edge/wiki/How-to-edit-deployment.*.template.json)
 
 # Build and run the solution project with simulator
 ## Setup IoT Edge Simulator
