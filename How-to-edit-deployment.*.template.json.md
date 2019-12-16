@@ -1,4 +1,4 @@
-# Description
+## Description
 "deployment.\*.template.json" is compatible with the [edge deployment manifest](https://docs.microsoft.com/en-us/azure/iot-edge/module-composition) JSON document. And after running command **"Azure IoT Edge: Build/Build and Push Edge Solution"** or **"Azure IoT Edge: Generate IoT Edge Deployment manifest"**. The final edge deployment manifest "deployment.\*.json" will be generated under "config" folder.
 
 "deployment.\*.template.json" helps to improve manifest editing experience. And also provide the capability to parse environment variables, module reference schema. Following list the differences between "deployment.\*.template.json" and edge deployment manifest.
@@ -29,7 +29,7 @@
 
 
   
-# Build the Edge solution with deployment.*.template.json
+## Build the Edge solution with deployment.*.template.json
 When run running command **"Azure IoT Edge: Build/Build and Push Edge Solution"**, it will
 * Stringfy the "createOptions" JSON object and fill in the string value.
 * Build the modules referenced through module schema. And fill in the image tag. The taget platform is pick from the global setting "Default platform of IoT Edge Solution". The setting could be updated through command **"Azure IoT Edge: Set default target platform for Edge Solution"**. With the default platform, docker file is picked from "[module.json](https://github.com/microsoft/vscode-azure-iot-edge/wiki/How-to-customize-%22module.json%22-file)" file under the module folder.
