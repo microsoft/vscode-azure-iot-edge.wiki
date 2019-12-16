@@ -5,13 +5,17 @@
 * "createOptions" supports JSON object in  "deployment.\*.template.json" while the value should be string in edge deployment manifest.
 * Environment variables could be used for example "$VALUE", and it will be expanded in the generated edge deployment manifest.
 * Module reference schema
+   
+  The module reference schema enables the deployment template to reference the module dynamically. When building, it could easily pick the docker file of target platform and build the referenced module from source code and auto-fill the image tag. The default target image platform is got from the global setting "Default platform of IoT Edge Solution". 
   1. Reference the module under the "modules" folder. For example the "csharpmodule" under "modules" folder
 
      **${MODULES.csharpmodule}**
 
      **${MODULES.csharpmodule.debug}**
 
-     **${MODULES.csharpmodule.[platform key]}** for example ${MODULES.csharpmodule.amd64.debug}
+     **${MODULES.csharpmodule.[platform key]}** 
+        
+        *For example ${MODULES.csharpmodule.amd64.debug}. Since platform key is provided explicitly, the default platform setting is ignored in this case.* 
 
   2. Reference the module outside the current solution, or other path. For example a module at relative path "../../outmodule"
 
@@ -19,9 +23,11 @@
 
      **${MODULEDIR.<../../outmodule>.debug}**
 
-     **${MODULEDIR.<../../outmodule>.[platform key]}** for example ${MODULEDIR.<../../outmodule>.amd64.debug}
+     **${MODULEDIR.<../../outmodule>.[platform key]}** 
+ 
+       *For example ${MODULEDIR.<../../outmodule>.amd64.debug}. Since platform key is provided explicitly, the default platform setting is ignored in this case.*
 
-   The module reference schema enables the deployment template to reference the module dynamically. When building, it could easily build the referenced module from source code and auto-fill the image tag.
+
   
 # Build the Edge solution with deployment.*.template.json
 When run running command **"Azure IoT Edge: Build/Build and Push Edge Solution"**, it will
